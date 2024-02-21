@@ -1,6 +1,6 @@
-[wiki_mparts_link]:https://gitlab.com/rafaelrangel/demlab/-/wikis/model-parts-file
-[wiki_parameters_link]:https://gitlab.com/rafaelrangel/demlab/-/wikis/project-parameters-file
-[wiki_classes_link]:https://gitlab.com/rafaelrangel/demlab/-/wikis/classes-documentation
+[wiki_mparts_link]:https://github.com/rlrangel/DEMLab/wiki/Model-Parts-File
+[wiki_parameters_link]:https://github.com/rlrangel/DEMLab/wiki/Project-Parameters-File
+[wiki_classes_link]:https://github.com/rlrangel/DEMLab/wiki/Classes-Documentation
 
 In these Wiki pages, you can find information on the input files of DEMLab ([Model Parts][wiki_mparts_link] and [Project Parameters][wiki_parameters_link]): how to build them to run a simulation and what is the meaning of each input field.
 
